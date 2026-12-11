@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#111114">
+<title>REGE RASSIA — RolePlay Forum</title>
+<style>
+:root{--bg:#101014;--panel:#19191f;--panel2:#202027;--line:#303039;--red:#e33443;--red2:#a91f2c;--text:#f4f4f6;--muted:#a4a4ad;--green:#57c58a}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{max-width:1120px;margin:auto;padding:0 18px}
+header{background:#151519;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:15px}
+.brand{display:flex;align-items:center;gap:11px;font-weight:900;letter-spacing:1px}
+.logo{width:42px;height:42px;border-radius:12px;background:linear-gradient(145deg,#f04a57,#8c101d);display:grid;place-items:center;font-weight:1000;font-size:19px;box-shadow:0 6px 22px #e3344333}
+.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:2px;font-weight:700}
+nav{display:flex;gap:20px;color:#d0d0d5;font-size:13px;font-weight:650}
+nav a:hover,.active{color:#ff6874}.actions{display:flex;gap:9px;align-items:center}
+button{border:0;border-radius:9px;padding:10px 15px;font-weight:750;cursor:pointer}
+.btn{background:var(--red);color:white}.btn:hover{background:#f04a57}.ghost{background:var(--panel2);color:white;border:1px solid var(--line)}
+.hero{padding:46px 0 30px;background:radial-gradient(ellipse at 85% 20%,#9f1e2a38,transparent 42%),linear-gradient(180deg,#17171d,#101014)}
+.hero-inner{display:flex;align-items:center;justify-content:space-between;gap:25px}
+.eyebrow{color:#ff6874;font-size:11px;font-weight:900;letter-spacing:2.5px}
+h1{font-size:clamp(34px,6vw,58px);line-height:1.02;margin:10px 0 12px;letter-spacing:-1.8px}
+h1 span{color:var(--red)}.lead{color:var(--muted);max-width:580px;margin:0 0 22px}
+.hero-card{width:230px;min-width:190px;background:linear-gradient(145deg,#292027,#19191f);border:1px solid #633039;border-radius:18px;padding:20px;text-align:center}
+.hero-card strong{display:block;font-size:31px;color:#ff5967}.hero-card small{color:var(--muted)}
+main{padding:26px 0 55px}.section-title{display:flex;align-items:center;justify-content:space-between;margin:0 0 13px}
+h2{font-size:18px;margin:0}.section-title p{color:var(--muted);font-size:12px;margin:3px 0 0}
+.layout{display:grid;grid-template-columns:1fr 290px;gap:18px}
+.category{border:1px solid var(--line);border-radius:13px;overflow:hidden;margin-bottom:14px;background:var(--panel)}
+.cat-head{padding:12px 15px;background:#202027;color:#ff6874;font-weight:850;font-size:12px;letter-spacing:1px}
+.forum-row{display:flex;align-items:center;gap:13px;padding:14px 15px;border-top:1px solid var(--line)}
+.forum-icon{width:39px;height:39px;flex:0 0 39px;border-radius:11px;background:#352027;color:#ff6874;display:grid;place-items:center;font-size:18px}
+.forum-info{flex:1;min-width:0}.forum-info b{display:block;font-size:14px}.forum-info span{color:var(--muted);font-size:12px}
+.forum-count{text-align:right;color:var(--muted);font-size:11px;white-space:nowrap}.forum-count b{display:block;color:#eee;font-size:14px}
+.sidebox{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:16px;margin-bottom:14px}
+.sidebox h3{margin:0 0 12px;font-size:14px}.stat{display:flex;justify-content:space-between;color:var(--muted);font-size:13px;padding:6px 0;border-bottom:1px solid var(--line)}.stat:last-child{border:0}.stat b{color:#fff}
+.notice{background:#241a1e;border:1px solid #633039;border-radius:10px;padding:12px;color:#e7cbd0;font-size:12px}
+footer{border-top:1px solid var(--line);padding:22px 0;color:var(--muted);font-size:12px}
+.modal{display:none;position:fixed;inset:0;background:#000b;z-index:10;place-items:center;padding:18px}.modal.open{display:grid}.dialog{width:min(420px,100%);background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px}.dialog h2{margin-bottom:14px}.field{display:block;width:100%;margin:8px 0 12px;background:#101014;border:1px solid var(--line);border-radius:8px;padding:11px;color:white}.dialog-actions{display:flex;gap:8px;justify-content:flex-end;margin-top:12px}
+@media(max-width:760px){.nav{flex-wrap:wrap;padding-top:12px;padding-bottom:12px}nav{order:3;width:100%;overflow:auto;gap:17px;padding:3px 0}.actions{margin-left:auto}.hero{padding-top:32px}.hero-inner{align-items:flex-start}.hero-card{display:none}.layout{grid-template-columns:1fr}.side{display:grid;grid-template-columns:1fr 1fr;gap:10px}.sidebox{margin:0}.forum-count{font-size:10px}.wrap{padding:0 13px}}
+@media(max-width:420px){.actions .ghost{display:none}.side{grid-template-columns:1fr}.forum-row{padding:12px}.forum-count{display:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+ <a class="brand" href="#"><span class="logo">R</span><span>REGE RASSIA<small>ROLEPLAY COMMUNITY</small></span></a>
+ <nav><a class="active" href="#home">Главная</a><a href="#forums">Форум</a><a href="#news">Новости</a><a href="#rules">Правила</a></nav>
+ <div class="actions"><button class="ghost" onclick="openModal('login')">Войти</button><button class="btn" onclick="openModal('register')">Регистрация</button></div>
+</div></header>
+<section class="hero" id="home"><div class="wrap hero-inner">
+ <div><div class="eyebrow">OFFICIAL GTA ROLEPLAY FORUM</div><h1>ТВОЯ ИСТОРИЯ.<br><span>ТВОЙ МИР.</span></h1><p class="lead">Добро пожаловать на форум REGE RASSIA. Общайся с игроками, следи за новостями проекта и участвуй в жизни игрового сообщества.</p><button class="btn" onclick="document.querySelector('#forums').scrollIntoView({behavior:'smooth'})">Перейти к разделам →</button></div>
+ <div class="hero-card"><strong>REGE</strong><b>RASSIA</b><small style="display:block;margin-top:8px">GTA ROLEPLAY</small></div>
+</div></section>
+<main class="wrap" id="forums">
+ <div class="section-title"><div><h2>Разделы форума</h2><p>Выбери интересующую тебя категорию</p></div></div>
+ <div class="layout"><div>
+  <section class="category"><div class="cat-head">ИНФОРМАЦИЯ О ПРОЕКТЕ</div>
+   <a class="forum-row" href="#news"><span class="forum-icon">▣</span><span class="forum-info"><b>Новости проекта</b><span>Важные события, обновления и объявления</span></span><span class="forum-count"><b>0</b>тем</span></a>
+   <a class="forum-row" href="#rules"><span class="forum-icon">§</span><span class="forum-info"><b>Правила проекта</b><span>Правила сервера и сообщества</span></span><span class="forum-count"><b>0</b>тем</span></a>
+  </section>
+  <section class="category"><div class="cat-head">ИГРОВОЕ СООБЩЕСТВО</div>
+   <a class="forum-row" href="#community"><span class="forum-icon">☷</span><span class="forum-info"><b>Общение игроков</b><span>Знакомства, обсуждения и вопросы</span></span><span class="forum-count"><b>0</b>тем</span></a>
+   <a class="forum-row" href="#community"><span class="forum-icon">✦</span><span class="forum-info"><b>Предложения по улучшению</b><span>Поделись идеями для развития проекта</span></span><span class="forum-count"><b>0</b>тем</span></a>
+  </section>
+  <section class="category"><div class="cat-head">ОБРАЩЕНИЯ И ЗАЯВЛЕНИЯ</div>
+   <a class="forum-row" href="#appeals"><span class="forum-icon">⚑</span><span class="forum-info"><b>Жалобы на игроков</b><span>Сообщить о нарушении правил</span></span><span class="forum-count"><b>0</b>тем</span></a>
+   <a class="forum-row" href="#appeals"><span class="forum-icon">⚖</span><span class="forum-info"><b>Жалобы на администрацию</b><span>Обращения по работе администрации</span></span><span class="forum-count"><b>0</b>тем</span></a>
+   <a class="forum-row" href="#appeals"><span class="forum-icon">▤</span><span class="forum-info"><b>Заявления</b><span>Набор в команду и игровые организации</span></span><span class="forum-count"><b>0</b>тем</span></a>
+  </section>
+ </div><aside class="side">
+  <div class="sidebox"><h3>Статистика форума</h3><div class="stat"><span>Темы</span><b>0</b></div><div class="stat"><span>Сообщения</span><b>0</b></div><div class="stat"><span>Участники</span><b>0</b></div></div>
+  <div class="sidebox" id="news"><h3>Последние новости</h3><p style="color:var(--muted);font-size:12px;margin:0">Пока новостей нет. Следи за обновлениями REGE RASSIA.</p></div>
+  <div class="notice" id="rules">Это стартовый дизайн форума. Перед запуском добавь официальные правила, контакты администрации и реальные ссылки проекта.</div>
+ </aside></div>
+</main>
+<footer><div class="wrap">© 2026 REGE RASSIA RolePlay. Неофициальный фан-сайт, если проект не является владельцем соответствующего игрового бренда.</div></footer>
+<div class="modal" id="modal" onclick="if(event.target===this)closeModal()"><div class="dialog"><h2 id="modalTitle">Вход</h2><p id="modalText" style="color:var(--muted);font-size:12px">Демонстрационная форма — аккаунты пока не сохраняются.</p><form onsubmit="event.preventDefault();alert('Это демонстрация. Настоящая регистрация подключается через сервер и базу данных.');closeModal()"><label>Электронная почта<input class="field" type="email" required placeholder="name@example.com"></label><label>Пароль<input class="field" type="password" required minlength="8" placeholder="Не менее 8 символов"></label><div class="dialog-actions"><button type="button" class="ghost" onclick="closeModal()">Закрыть</button><button class="btn" type="submit">Продолжить</button></div></form></div></div>
+<script>
+function openModal(type){document.getElementById('modalTitle').textContent=type==='register'?'Регистрация':'Вход';document.getElementById('modal').classList.add('open')}
+function closeModal(){document.getElementById('modal').classList.remove('open')}
+</script>
+</body></html>
